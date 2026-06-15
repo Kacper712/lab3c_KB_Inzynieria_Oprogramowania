@@ -1,0 +1,19 @@
+DZIEDZINA PROBLEMU: 
+SYSTEM HUTNICZY
+ 
+Opis problemu:
+System opisuje relacje miedzy Hutnikiem, Piecem Hutniczym i Palnikiem
+w uproszczonym systemie zarzadzania oddzialem huty zelaza.
+ 
+Klasy:
+X1 = Hutnik
+X2 = PiecHutniczy
+X3 = Palnik
+
+Uzasadnienie wyboru relacji:
+- Agregacja (Hutnik - PiecHutniczy): piec stoi w hali niezaleznie od obsługi,
+  moze byc obsługiwany przez roznych hutnikow na roznych zmianach lub
+  czekac w trybie bez przypisanego pracownika.
+- Kompozycja (PiecHutniczy - Palnik): palnik jest fizycznie wmontowany
+  w konstrukcje pieca, nie ma zadnego sensu poza piecem,
+  do ktorego zostal zainstalowany. Zezlomowanie pieca likwiduje palniki.
